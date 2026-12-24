@@ -7,6 +7,7 @@ FastAPI, PostgreSQL, and Redis (GEO/PubSub) order dispatch and tracking backend.
 cp .env.example .env
 docker compose up -d --build
 pytest -q
+python scripts/simulate.py
 ```
 
 ## Environment
