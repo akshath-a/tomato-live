@@ -13,7 +13,7 @@ pytest -q
 - `DATABASE_URL`
 - `REDIS_URL`
 - `WEBHOOK_SECRET` (`whsec_aiopen_r2_test`)
-- `ENABLE_EVAL_ROUTES`
+- `ENABLE_EVAL_HOOKS`
 
 ## Architecture & Tracking
 - Dispatch queue: `dispatch:queue` (list) and `dispatch:offer_expiries` (ZSET) with `Order -> Rider -> DeliveryOffer` lock order; riders silent >60s are offline.
